@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <h2>🎓 ComplaintHub</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#form">Submit</a>
+        <a href="#dashboard">Dashboard</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Your Voice Matters</h1>
+    <p>Raise complaints easily and track them anytime</p>
+    <button onclick="scrollToForm()">Submit Complaint</button>
+</section>
+
+<!-- Complaint Form -->
+<section id="form" class="form-section">
+    <h2>Submit Complaint</h2>
+
+    <form id="complaintForm">
+        <input type="text" placeholder="Your Name" required>
+
+        <select required>
+            <option value="">Select Category</option>
+            <option>Academics</option>
+            <option>Hostel</option>
+            <option>Canteen</option>
+            <option>Transport</option>
+        </select>
+
+        <textarea placeholder="Describe your issue..." required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<!-- Dashboard -->
+<section id="dashboard" class="dashboard">
+    <h2>Complaint Dashboard</h2>
+
+    <div class="cards" id="cardsContainer">
+        <!-- Dynamic Cards -->
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
